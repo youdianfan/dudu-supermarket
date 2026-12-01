@@ -1,0 +1,427 @@
+{
+  "guideGarage": {
+    "file": "packed/guideGarage-8345afe6f41d8947.mp3",
+    "hash": "70c3c4ba37182a27",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "guideRoll": {
+    "file": "packed/guideRoll-cddbe22df5a91523.mp3",
+    "hash": "3d617c06a72b79be",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "guideToy": {
+    "file": "packed/guideToy-582e85a68461468c.mp3",
+    "hash": "147ffdf8ab5c90d9",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "guideCamp": {
+    "file": "packed/guideCamp-d9b2e892743c70dd.mp3",
+    "hash": "9a19380985726145",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tasteRoll": {
+    "file": "packed/tasteRoll-21143e0c74f3cf45.mp3",
+    "hash": "9b0797f639f7d7d2",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tasteChicken": {
+    "file": "packed/tasteChicken-7d3db8566b9cd233.mp3",
+    "hash": "12e272d53422e033",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tasteCroissant": {
+    "file": "packed/tasteCroissant-d92f41ffe5e6da09.mp3",
+    "hash": "8e8900564537a14f",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tasteCafe": {
+    "file": "packed/tasteCafe-31d4f73b168629f9.mp3",
+    "hash": "a8e6d9b40a1b8873",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "playBear": {
+    "file": "packed/playBear-eee8df79d30c58cf.mp3",
+    "hash": "412ba3149ea91a81",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "playBrick": {
+    "file": "packed/playBrick-def7c462c39dbd38.mp3",
+    "hash": "bda8515f908403f8",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "playCar": {
+    "file": "packed/playCar-e2c8d0226f8405ab.mp3",
+    "hash": "ad8ce2127b573a2d",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "playPiano": {
+    "file": "packed/playPiano-acac83944cf78a04.mp3",
+    "hash": "9baba9c214d82f99",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "greet": {
+    "file": "packed/greet-7499d2cf1a2dd816.mp3",
+    "hash": "d289d55a678717db",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "stock": {
+    "file": "packed/stock-1e0bf1b69752ac18.mp3",
+    "hash": "48c3b83ce2fe8ace",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "start_drive": {
+    "file": "packed/start_drive-c938f4be7b73293c.mp3",
+    "hash": "1dd6d4198a2d9351",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "crossroad": {
+    "file": "packed/crossroad-719c2cfd962461d0.mp3",
+    "hash": "8b0ed1e4ed322412",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "red": {
+    "file": "packed/red-6d78242f43d08256.mp3",
+    "hash": "182d2f9c64737625",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "yellow": {
+    "file": "packed/yellow-30e0154a68fc9747.mp3",
+    "hash": "9a13513297b2f640",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "green": {
+    "file": "packed/green-25e93e713fbb59c4.mp3",
+    "hash": "5701bd04c1d56837",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "straight": {
+    "file": "packed/straight-431491323aa6be0b.mp3",
+    "hash": "4490146f4cf31f3b",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "good_turn": {
+    "file": "packed/good_turn-1c984ce78082dedb.mp3",
+    "hash": "0ed7193a25b0c8db",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "lane": {
+    "file": "packed/lane-26f83e93387b19f8.mp3",
+    "hash": "48e7b215e72ca3e0",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "park": {
+    "file": "packed/park-c2e8e632736a587c.mp3",
+    "hash": "5329f03fc8525d6a",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "parked": {
+    "file": "packed/parked-401e90390a04ede3.mp3",
+    "hash": "ae4b5d00a1e36654",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "card": {
+    "file": "packed/card-9740058d1a7ee66a.mp3",
+    "hash": "62e5c64730076614",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "lift": {
+    "file": "packed/lift-60ab49113bf8bf2a.mp3",
+    "hash": "37a9100458bd966b",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "escalator": {
+    "file": "packed/escalator-33f9fbca5d60e65f.mp3",
+    "hash": "e7093932603fcf9b",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "cart": {
+    "file": "packed/cart-cfbb9df9ba723780.mp3",
+    "hash": "720c182f2d55a41e",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "apple": {
+    "file": "packed/apple-9e55b8cb48aa4392.mp3",
+    "hash": "ef843417170650d8",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "banana": {
+    "file": "packed/banana-9800bd2d6f780a66.mp3",
+    "hash": "420f8f0db3b858ac",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "grape": {
+    "file": "packed/grape-ce9f05552640443f.mp3",
+    "hash": "d73a11563752616d",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "cherry": {
+    "file": "packed/cherry-8ca457917585491b.mp3",
+    "hash": "e8db94eb1ef61b51",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "melon": {
+    "file": "packed/melon-5fd469f7c964d140.mp3",
+    "hash": "5c8bd5867a20ca61",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "roll": {
+    "file": "packed/roll-95b9e7f6644d51f1.mp3",
+    "hash": "5e50540885bcda53",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "chicken": {
+    "file": "packed/chicken-15654cef90c4600a.mp3",
+    "hash": "718b77a2d5c46373",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "bear": {
+    "file": "packed/bear-963661f69ce6284d.mp3",
+    "hash": "43d592e54bb9ebcf",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "water": {
+    "file": "packed/water-b1a865d60e577fce.mp3",
+    "hash": "bb8b77cebaf7063b",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "blocks": {
+    "file": "packed/blocks-d96c5e84cb7bcad5.mp3",
+    "hash": "73576211b51e1b47",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "pizza": {
+    "file": "packed/pizza-96866e288734c021.mp3",
+    "hash": "cd55ef539df3caab",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "cereal": {
+    "file": "packed/cereal-bd8099d7f267576f.mp3",
+    "hash": "817365bbc11a886d",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "pantry": {
+    "file": "packed/pantry-67f344751bbabd4b.mp3",
+    "hash": "f109b98cb1eaf429",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "fryer": {
+    "file": "packed/fryer-c305b68d8176481e.mp3",
+    "hash": "d9c7e68b27073040",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "milk": {
+    "file": "packed/milk-1019c9d922eb5980.mp3",
+    "hash": "28fde415e2fc849e",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "yogurt": {
+    "file": "packed/yogurt-c01c938d9d90e919.mp3",
+    "hash": "ac30ec422e22aab1",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "dumplings": {
+    "file": "packed/dumplings-d29563d44f982b84.mp3",
+    "hash": "0a1a23e738086c36",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "iceCream": {
+    "file": "packed/iceCream-8e982f4265d05049.mp3",
+    "hash": "91e439e3ec934fbc",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tv55": {
+    "file": "packed/tv55-0b94695f05b00e5b.mp3",
+    "hash": "c82dc406fbef16e9",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tv65": {
+    "file": "packed/tv65-46e1e3ec8006ab74.mp3",
+    "hash": "abf12d66bf94a8fb",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "stroller": {
+    "file": "packed/stroller-9d3ac03a7f5ff37f.mp3",
+    "hash": "967231abab10c449",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "strollerTravel": {
+    "file": "packed/strollerTravel-599d30ffc72d27d8.mp3",
+    "hash": "93949802303c96e6",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "throw": {
+    "file": "packed/throw-89b4f857ec82a15b.mp3",
+    "hash": "1fc18ccd4f8b17b6",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "towel": {
+    "file": "packed/towel-e39e0d7e4f0517f1.mp3",
+    "hash": "c71aa18863367ea0",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "cooker": {
+    "file": "packed/cooker-43340f93a288bea0.mp3",
+    "hash": "cdfc3279af78e999",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "kettle": {
+    "file": "packed/kettle-ff8019b737f5122d.mp3",
+    "hash": "9326bfaff5ca9e4b",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tent": {
+    "file": "packed/tent-8b3139f0695261d9.mp3",
+    "hash": "e63f78e57dc80bdc",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "familyTent": {
+    "file": "packed/familyTent-5fd3527c3a3ae46f.mp3",
+    "hash": "7539cd985e60744f",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "campTable": {
+    "file": "packed/campTable-0ff202b03079223b.mp3",
+    "hash": "3a4e12897ec8b4f6",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "foldingChair": {
+    "file": "packed/foldingChair-5e1ec96e280e9b8a.mp3",
+    "hash": "86d86547cfaf3b03",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "mat": {
+    "file": "packed/mat-f07defe86a5a30e7.mp3",
+    "hash": "c0470f83616bd5bc",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "lantern": {
+    "file": "packed/lantern-5fc247fb1300d65d.mp3",
+    "hash": "71e4d2c076c48a1e",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "hotdog": {
+    "file": "packed/hotdog-42c6571acf661097.mp3",
+    "hash": "0eeb1657d508bbe0",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "beefWrap": {
+    "file": "packed/beefWrap-484d18d0fdf614ad.mp3",
+    "hash": "4faa971d7c7c0e49",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "croissant": {
+    "file": "packed/croissant-801cd8a4cd3f745c.mp3",
+    "hash": "c5328b46ad5bdb58",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "rcCar": {
+    "file": "packed/rcCar-63e96c005bfb5a34.mp3",
+    "hash": "ed4afb68777d279b",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "piano": {
+    "file": "packed/piano-b8517e9a3028f3e1.mp3",
+    "hash": "120699d31f546a46",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "tomatoSauce": {
+    "file": "packed/tomatoSauce-b1c77c53241dd224.mp3",
+    "hash": "c9439b448ca57e17",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "pasta": {
+    "file": "packed/pasta-c40a126a5a03a7dc.mp3",
+    "hash": "81c24f993c5861b4",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "shortbread": {
+    "file": "packed/shortbread-ad00ec073184b7dc.mp3",
+    "hash": "ea68f3a5a01be675",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "pictureBook": {
+    "file": "packed/pictureBook-e4b8705015745792.mp3",
+    "hash": "6cc350d68fc2439d",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "crayons": {
+    "file": "packed/crayons-c4f1d29877f830e2.mp3",
+    "hash": "506cefb680a8f7b2",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "puzzle": {
+    "file": "packed/puzzle-fa19762e841bb9e5.mp3",
+    "hash": "31794150a02cb939",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "headphones": {
+    "file": "packed/headphones-2afc24997dced7dd.mp3",
+    "hash": "85bdbe9c4a6908f8",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "speaker": {
+    "file": "packed/speaker-0ef21eab20bcce7e.mp3",
+    "hash": "43cf2ddfadb73e79",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "deskLamp": {
+    "file": "packed/deskLamp-7a0ecf5475986b6c.mp3",
+    "hash": "6714aa626f7f1b0e",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "flask": {
+    "file": "packed/flask-e233b84437de9807.mp3",
+    "hash": "4013722dc805793f",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "lunchBox": {
+    "file": "packed/lunchBox-cb6147ab394c6b43.mp3",
+    "hash": "e591a5e83c8de4d3",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "binoculars": {
+    "file": "packed/binoculars-b5c2c8345070cbba.mp3",
+    "hash": "86d65bde56e6aa7d",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "till": {
+    "file": "packed/till-fc83694f8ad8ea30.mp3",
+    "hash": "1d0915fb30d882cd",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "selfScan": {
+    "file": "packed/selfScan-57681149a7a2393a.mp3",
+    "hash": "90db99cb068dc174",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "scan": {
+    "file": "packed/scan-478af8921b6307e6.mp3",
+    "hash": "13c1e3fd871092ac",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "paid": {
+    "file": "packed/paid-75f69076fe8d826c.mp3",
+    "hash": "150556eb4b1245e6",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "hatch": {
+    "file": "packed/hatch-916f0234edb7e75b.mp3",
+    "hash": "c649fcd2ebbf8c82",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "loaded": {
+    "file": "packed/loaded-6daa527521041e47.mp3",
+    "hash": "d6bddb5858f74fab",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "home": {
+    "file": "packed/home-a1605a4f51fda9d1.mp3",
+    "hash": "a0e24d38729c77b9",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "finish": {
+    "file": "packed/finish-e5df011f86610f8f.mp3",
+    "hash": "59d4256a61f90f75",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  }
+}

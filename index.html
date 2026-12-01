@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f2e8" />
+    <link rel="icon" href="data:," />
+    <title>嘟嘟超市：全流程购物模拟</title>
+    <script type="module" crossorigin src="/dudu-supermarket/assets/game-DrkHsdPU.js"></script>
+    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/preload-helper-RM1Z70ec.js">
+    <link rel="stylesheet" crossorigin href="/dudu-supermarket/assets/game-C7X_obIh.css">
+  </head>
+  <body>
+    <div
+      id="launch"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="launchTitle"
+    >
+      <div class="launch-card">
+        <div class="launch-art" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 600px)" srcset="./store-cover-small.webp" />
+            <img src="./store-cover.webp" alt="" fetchpriority="high" width="1536" height="1024" />
+          </picture>
+        </div>
+        <div class="launch-copy">
+          <div class="launch-heading">
+            <p class="launch-sub">亲子购物模拟</p>
+            <h1 id="launchTitle"><span>嘟嘟</span><span>超市</span></h1>
+            <p class="launch-intro">开车到店，自由选购。</p>
+          </div>
+          <div class="launch-controls">
+            <div class="launch-status">
+              <span id="launchStage" role="status">正在打开游戏…</span>
+              <span id="launchCount" aria-hidden="true">0%</span>
+            </div>
+            <progress id="launchProgress" aria-label="游戏准备进度" max="6" value="0"></progress>
+            <div class="launch-choices">
+              <button id="launchEnter" type="button" data-activity="normal" disabled>
+                <span id="launchPrimaryLabel">开车出发</span><span class="launch-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+            <button id="launchRetry" type="button" hidden>重新载入 <span aria-hidden="true">↻</span></button>
+            <noscript><p>请开启 JavaScript 后重新载入游戏。</p></noscript>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="app" inert></div>
+  </body>
+</html>

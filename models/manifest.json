@@ -1,0 +1,12 @@
+{
+  "adult": "optimized/adult-2a921caac688f087.glb",
+  "@crowd/adult": "optimized/crowd-adult-e1c3640b8422c33d.glb",
+  "kid": "optimized/kid-d68ee825610a82de.glb",
+  "@crowd/kid": "optimized/crowd-kid-e5059e53e310915a.glb",
+  "mint": "optimized/mint-75c8cac53b104b5a.glb",
+  "@crowd/mint": "optimized/crowd-mint-dcdbd9d42e0f5836.glb",
+  "rowan": "optimized/rowan-ed8c56edda697712.glb",
+  "@crowd/rowan": "optimized/crowd-rowan-d1cf4b3ba1a748e1.glb",
+  "toffee": "optimized/toffee-4ba71f1d3f3104b6.glb",
+  "@crowd/toffee": "optimized/crowd-toffee-09aeec6de75add86.glb"
+}
