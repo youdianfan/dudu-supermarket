@@ -69,6 +69,46 @@
     "hash": "48c3b83ce2fe8ace",
     "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
   },
+  "driveTouchHelp": {
+    "file": "packed/driveTouchHelp-b926111c5aa86f81.mp3",
+    "hash": "313aef12fe6d34e5",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveKeysHelp": {
+    "file": "packed/driveKeysHelp-4150ad7657713730.mp3",
+    "hash": "a7258859fa367d7c",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveTouchGo": {
+    "file": "packed/driveTouchGo-2f9d792024ed93fa.mp3",
+    "hash": "15423bc4763cc784",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveKeysGo": {
+    "file": "packed/driveKeysGo-8ff167e79cabfda4.mp3",
+    "hash": "2a14be8e903e4480",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveTouchBrake": {
+    "file": "packed/driveTouchBrake-d40bc35c2d2cd7f4.mp3",
+    "hash": "4799289a20dd38c2",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveKeysBrake": {
+    "file": "packed/driveKeysBrake-885a8b27ea127c7c.mp3",
+    "hash": "157004b53fbaa63c",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveTouchBack": {
+    "file": "packed/driveTouchBack-8e619aad7cea5a5e.mp3",
+    "hash": "a92aa101e449c4e3",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "driveKeysBack": {
+    "file": "packed/driveKeysBack-1e41adf485153783.mp3",
+    "hash": "8c4eee1013a4a865",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
   "start_drive": {
     "file": "packed/start_drive-c938f4be7b73293c.mp3",
     "hash": "1dd6d4198a2d9351",
@@ -137,6 +177,11 @@
   "cart": {
     "file": "packed/cart-cfbb9df9ba723780.mp3",
     "hash": "720c182f2d55a41e",
+    "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
+  },
+  "walkLookTouch": {
+    "file": "packed/walkLookTouch-178e20903f981300.mp3",
+    "hash": "4f02182a05528c6a",
     "profile": "kokoro-1.1-zh-int8/zf_002/warm-1"
   },
   "apple": {
