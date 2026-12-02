@@ -2,150 +2,45 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,viewport-fit=cover"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#faf5e9" />
+    <link rel="icon" href="data:," />
     <title>角色转台 · 嘟嘟超市</title>
-    <style>
-      :root {
-        font:
-          16px/1.4 system-ui,
-          sans-serif;
-        color: #302e2b;
-        background: #e9e6df;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        height: 100svh;
-        display: grid;
-        grid-template-rows: auto minmax(0, 1fr) auto;
-      }
-      header,
-      footer {
-        padding: 12px max(16px, env(safe-area-inset-right)) 12px
-          max(16px, env(safe-area-inset-left));
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        flex-wrap: wrap;
-        background: #f7f5f0;
-      }
-      h1 {
-        font-size: 20px;
-        margin: 0;
-      }
-      main {
-        position: relative;
-        min-height: 0;
-      }
-      canvas {
-        display: block;
-        width: 100%;
-        height: 100%;
-        touch-action: none;
-        cursor: grab;
-      }
-      canvas:active {
-        cursor: grabbing;
-      }
-      nav {
-        display: flex;
-        align-items: center;
-        gap: 4px;
-        flex-wrap: wrap;
-      }
-      button,
-      a {
-        font: inherit;
-        color: inherit;
-        min-height: 42px;
-        padding: 7px 13px;
-        border: 1px solid transparent;
-        border-radius: 14px;
-        background: transparent;
-        cursor: pointer;
-        text-decoration: none;
-      }
-      button[aria-pressed='true'] {
-        background: #194d41;
-        color: white;
-      }
-      button:hover,
-      a:hover {
-        border-color: #bcbab3;
-      }
-      button:focus-visible,
-      a:focus-visible,
-      canvas:focus-visible {
-        outline: 3px solid #0066cc;
-        outline-offset: -3px;
-      }
-      a {
-        background: #e5ede6;
-      }
-      #status {
-        position: absolute;
-        left: 50%;
-        top: 50%;
-        transform: translate(-50%, -50%);
-        margin: 0;
-        background: #fff;
-        padding: 10px 16px;
-        border-radius: 12px;
-      }
-      @media (max-width: 560px) {
-        header,
-        footer {
-          gap: 4px;
-          padding: 8px 10px;
-        }
-        button,
-        a {
-          font-size: 14px;
-          padding: 7px 9px;
-        }
-        h1 {
-          font-size: 17px;
-        }
-      }
-    </style>
-    <script type="module" crossorigin src="/dudu-supermarket/assets/turnaround-B1SJFaN0.js"></script>
-    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/preload-helper-RM1Z70ec.js">
-    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/three-core-D_2mBo70.js">
-    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/three-webgl-DKtemwS1.js">
-    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/ModelLibrary-By-XFlRY.js">
+    <script type="module" crossorigin src="/dudu-supermarket/assets/turnaround-CfPIO-5q.js"></script>
+    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/CanvasSurface-BgMHSCT6.js">
+    <link rel="stylesheet" crossorigin href="/dudu-supermarket/assets/CanvasSurface-C82IxPDA.css">
+    <link rel="stylesheet" crossorigin href="/dudu-supermarket/assets/turnaround-1MoUSrtU.css">
   </head>
   <body>
     <header>
-      <h1>角色转台</h1>
-      <nav aria-label="选择角色" id="people"></nav>
-      <a id="play" href="./?preview=cart">去卖场推车 ↗</a>
+      <canvas class="toolbar" id="studioTop" aria-hidden="true"></canvas>
+      <div class="canvas-semantics">
+        <h1>角色转台</h1>
+        <nav aria-label="选择角色" id="people"></nav>
+        <a id="play" href="./">进入游戏 ↗</a>
+      </div>
     </header>
     <main>
-      <canvas
-        tabindex="0"
-        aria-label="角色三维模型，拖动或按左右方向键旋转"
-      ></canvas>
-      <p role="status" id="status">正在加载模型…</p>
+      <canvas id="studioModel" tabindex="0" aria-label="角色三维模型，拖动或按左右方向键旋转"></canvas>
+      <canvas id="studioMessage" aria-hidden="true"></canvas>
+      <div class="canvas-semantics">
+        <p role="status" id="status">正在加载模型…</p>
+        <button id="studioRetry" hidden>重新载入</button>
+      </div>
     </main>
     <footer>
-      <nav id="angles" aria-label="正交视角">
-        <button data-angle="front">正面</button
-        ><button data-angle="side">侧面</button
-        ><button data-angle="rear">背面</button
-        ><button data-angle="quarter">斜后方</button>
-      </nav>
-      <nav aria-label="查看细节">
-        <button id="closeup" aria-pressed="false">面部近景</button
-        ><button id="outfit">随机穿搭</button
-        ><button id="original">原版穿搭</button
-        ><button id="spin" aria-pressed="false">自动旋转</button>
-      </nav>
+      <canvas class="toolbar" id="studioBottom" aria-hidden="true"></canvas>
+      <div class="canvas-semantics">
+        <nav id="angles" aria-label="正交视角">
+          <button data-angle="front">正面</button><button data-angle="side">侧面</button>
+          <button data-angle="rear">背面</button><button data-angle="quarter">斜后方</button>
+        </nav>
+        <nav aria-label="查看细节">
+          <button id="closeup" aria-pressed="false">面部近景</button>
+          <button id="outfit">随机穿搭</button><button id="original">原版穿搭</button>
+          <button id="spin" aria-pressed="false">自动旋转</button>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>

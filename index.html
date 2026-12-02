@@ -2,53 +2,28 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#f5f2e8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff4de" />
     <link rel="icon" href="data:," />
+    <link rel="preload" as="image" href="./store-cover-small.webp" media="(max-width: 600px)" />
+    <link rel="preload" as="image" href="./store-cover.webp" media="(min-width: 601px)" />
     <title>嘟嘟超市：全流程购物模拟</title>
-    <script type="module" crossorigin src="/dudu-supermarket/assets/game-Cq1GzCwK.js"></script>
-    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/preload-helper-RM1Z70ec.js">
-    <link rel="stylesheet" crossorigin href="/dudu-supermarket/assets/game-C7X_obIh.css">
+    <script type="module" crossorigin src="/dudu-supermarket/assets/game-DBPxavfm.js"></script>
+    <link rel="modulepreload" crossorigin href="/dudu-supermarket/assets/CanvasSurface-BgMHSCT6.js">
+    <link rel="stylesheet" crossorigin href="/dudu-supermarket/assets/CanvasSurface-C82IxPDA.css">
   </head>
   <body>
-    <div
-      id="launch"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="launchTitle"
-    >
-      <div class="launch-card">
-        <div class="launch-art" aria-hidden="true">
-          <picture>
-            <source media="(max-width: 600px)" srcset="./store-cover-small.webp" />
-            <img src="./store-cover.webp" alt="" fetchpriority="high" width="1536" height="1024" />
-          </picture>
-        </div>
-        <div class="launch-copy">
-          <div class="launch-heading">
-            <p class="launch-sub">亲子购物模拟</p>
-            <h1 id="launchTitle"><span>嘟嘟</span><span>超市</span></h1>
-            <p class="launch-intro">开车到店，自由选购。</p>
-          </div>
-          <div class="launch-controls">
-            <div class="launch-status">
-              <span id="launchStage" role="status">正在打开游戏…</span>
-              <span id="launchCount" aria-hidden="true">0%</span>
-            </div>
-            <progress id="launchProgress" aria-label="游戏准备进度" max="6" value="0"></progress>
-            <div class="launch-choices">
-              <button id="launchEnter" type="button" data-activity="normal" disabled>
-                <span id="launchPrimaryLabel">开车出发</span><span class="launch-arrow" aria-hidden="true">→</span>
-              </button>
-            </div>
-            <button id="launchRetry" type="button" hidden>重新载入 <span aria-hidden="true">↻</span></button>
-            <noscript><p>请开启 JavaScript 后重新载入游戏。</p></noscript>
-          </div>
-        </div>
+    <div id="launch" role="dialog" aria-modal="true" aria-labelledby="launchTitle">
+      <canvas id="launchCanvas" aria-hidden="true"></canvas>
+      <div class="canvas-semantics">
+        <h1 id="launchTitle">嘟嘟超市</h1>
+        <p>亲子购物模拟。开车到店，自由选购。</p>
+        <p id="launchStage" role="status">正在打开游戏…</p>
+        <progress id="launchProgress" aria-label="游戏准备进度" max="6" value="0"></progress>
+        <button id="launchEnter" type="button" data-activity="normal" disabled>开车出发</button>
+        <button id="launchRetry" type="button" hidden>重新载入</button>
       </div>
+      <noscript>请开启 JavaScript 后重新载入游戏。</noscript>
     </div>
     <div id="app" inert></div>
   </body>
